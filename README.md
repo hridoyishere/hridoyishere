@@ -1,6 +1,6 @@
 Hello!
 <br/>
-I’m a Full-Stack Software Developer
+I’m a Software Engineer
 <br/>
 I build applications with **Flutter**| **React.js**| **Next.js**.
 <br/>
